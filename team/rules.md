@@ -1,5 +1,7 @@
 # How we work
 
+**From Monday, 7 December 2026. Pakka.**
+
 1. **Standup at 12:00.** Every day.
 2. **A different idea every day.** Each of us brings one new idea.
 3. **Ads: 60% is OK.** Ship ads once they're good enough, then improve them from the results.

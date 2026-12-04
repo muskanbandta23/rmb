@@ -2,6 +2,18 @@
 
 We build, fix and grow brands online, from the first logo to the first thousand customers.
 
+## Our promise
+
+**Starting Monday, 7 December 2026, all three of us follow everything here. Pakka. 🤝**
+
+- Standup at 12:00 every day
+- 2 hours of learning every day ([learning tracks](team/learning.md))
+- One new idea from each of us every day
+- Every line of code read before it's pushed
+- All the [team rules](team/rules.md), no excuses
+
+— Riya, Muskan, Bableen
+
 ## What we do
 
 - **Websites:** new sites built from scratch
