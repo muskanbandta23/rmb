@@ -13,17 +13,17 @@ We build, fix and grow brands online, from the first logo to the first thousand 
 
 ## Team
 
-| Who | Owns |
-|---|---|
-| **Riya** | Ads, growth, strategy, onboarding flows |
-| **Muskan** | Content, SEO, GEO, rankings |
-| **Bableen** | Design, logo, branding |
+| Who | Business | Code |
+|---|---|---|
+| **Riya** | Ads, growth, strategy, onboarding flows | Backend + database |
+| **Muskan** | Content, SEO, GEO, rankings | Backend + database |
+| **Bableen** | Design, logo, branding | Frontend + design |
 
-Tech and client operations are run with AI tooling.
+**Stack:** Java, Spring Boot, MySQL, React, TypeScript
 
 ## In this repo
 
-- [`team/`](team/): who owns what
+- [`team/`](team/): [roles](team/roles.md), [how we work](team/rules.md), [learning tracks](team/learning.md)
 - [`services/`](services/): our packages
 - [`playbooks/`](playbooks/): how we do the work
 - [`site/`](site/): our own website (coming soon)
